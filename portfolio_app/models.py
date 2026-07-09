@@ -1,0 +1,29 @@
+from django.db import models
+
+class PersonalInformation(models.Model):
+    # Name
+    first_name = models.CharField(max_length=100)
+    middle_name = models.CharField(max_length=100, blank=True)
+    last_name = models.CharField(max_length=100)
+
+    # About Me
+    summary = models.TextField()
+
+    # Contact Information
+    contact_number = models.CharField(max_length=20)
+    email = models.EmailField()
+    address = models.CharField(max_length=255)
+
+    def __str__(self):
+        return f"{self.first_name} {self.last_name}"
+
+
+class Project(models.Model):
+    project_name = models.CharField(max_length=200)
+    description = models.TextField()
+    tech_stack = models.CharField(max_length=255)
+    link = models.URLField(blank=True)
+
+    def __str__(self):
+        return self.project_name
+

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Personal Information</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<h1>My Projects</h1>
+
+<ul>
+
+{% for project in projects %}
+
+    <li>
+        <a href="/projects/{{ project.id }}/">
+            {{ project.project_name }}
+        </a>
+    </li>
+
+{% endfor %}
+
+</ul>
+
+<a href="/">Back to About Me</a>
+
+</body>
+</html>

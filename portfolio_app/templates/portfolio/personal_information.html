@@ -1,0 +1,35 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Personal Information</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+<div class="container">
+
+    <h1>About Me</h1>
+
+    <h2>{{ person.first_name }} {{ person.middle_name }} {{ person.last_name }}</h2>
+
+    <p>{{ person.summary }}</p>
+
+    <hr>
+
+    <h3>Contact Information</h3>
+
+    <p><strong>Phone:</strong> {{ person.contact_number }}</p>
+    <p><strong>Email:</strong> {{ person.email }}</p>
+    <p><strong>Address:</strong> {{ person.address }}</p>
+
+    <br>
+
+    <a href="/projects/">View My Projects</a>
+
+<body>
+<div class="container">
+</html>
